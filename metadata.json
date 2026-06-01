@@ -1,0 +1,6 @@
+{
+  "name": "Southern Fabricators",
+  "description": "Precision steel fabrication and futuristic industrial engineering solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
